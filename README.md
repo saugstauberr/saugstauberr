@@ -4,11 +4,6 @@
 ### Hello there! 👋
 ### My name is Saugstauber and I'm a self-taught developer!
 
-### Skills:
-- C#
-- HTML/CSS
-- JavaScript
-
 <!--
 **saugstauberr/saugstauberr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
