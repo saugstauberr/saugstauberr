@@ -1,8 +1,10 @@
-![grafik](https://user-images.githubusercontent.com/57033944/175437566-0c4af397-b17a-4566-a11e-ea5feaf345aa.png)
+# Hey, I'm Martin 👋
 
+Self-taught developer with a passion for building things, exploring technology and figuring out how stuff works.
 
-### Hello there! 👋
-### My name is Saugstauber and I'm a self-taught developer!
+💻 Development: C#, C++ (Embedded), .NET, JavaScript, TypeScript, Vue & Electron
+🖥️ Tech: Homelabbing, self-hosting, embedded-projects, Linux & networking
+🎧 Other interests: DJing, audio & lighting technology, electronics and motorsports.
 
 <!--
 **saugstauberr/saugstauberr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
