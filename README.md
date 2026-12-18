@@ -2,9 +2,9 @@
 
 Self-taught developer with a passion for building things, exploring technology and figuring out how stuff works.
 
-💻 Development: C#, C++ (Embedded), .NET, JavaScript, TypeScript, Vue & Electron
-🖥️ Tech: Homelabbing, self-hosting, embedded-projects, Linux & networking
-🎧 Other interests: DJing, audio & lighting technology, electronics and motorsports.
+- 💻 Development: C#, C++ (Embedded), .NET, JavaScript, TypeScript, Vue & Electron
+- ⚙️ Tech: Homelabbing, self-hosting, embedded-projects, Linux & networking
+- 🎧 Other interests: DJing, audio & lighting technology, electronics and motorsports.
 
 <!--
 **saugstauberr/saugstauberr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
